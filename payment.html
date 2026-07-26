@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Payment | Makmur Jaya Kamera</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+
+</head>
+
+<body>
+
+<br><br><br>
+
+<div class="container">
+
+<div class="card" style="max-width:750px;margin:auto;padding:35px;">
+
+    <h1 class="title" align="center">
+        FORM PEMBAYARAN
+    </h1>
+
+    <p class="subtitle" align="center">
+        Lengkapi data berikut untuk menyelesaikan proses penyewaan kamera.
+    </p>
+
+    <hr><br>
+
+    <form id="formPayment">
+
+        <b>Nama Lengkap</b><br><br>
+
+        <input
+        type="text"
+        id="nama"
+        required
+        style="width:100%;padding:12px;">
+
+        <br><br>
+
+        <b>Email</b><br><br>
+
+        <input
+        type="email"
+        id="email"
+        required
+        style="width:100%;padding:12px;">
+
+        <br><br>
+
+        <b>Metode Pembayaran</b>
+
+        <br><br>
+
+        <label>
+            <input type="radio"
+            name="payment"
+            value="Gopay"
+            checked>
+
+            GoPay
+        </label>
+
+        <br>
+
+        <label>
+            <input type="radio"
+            name="payment"
+            value="SeaBank">
+
+            SeaBank
+        </label>
+
+        <br>
+
+        <label>
+            <input type="radio"
+            name="payment"
+            value="BNI">
+
+            BNI (+2%)
+        </label>
+
+        <br><br>
+
+        <b>Pengambilan Barang</b>
+
+        <br><br>
+
+        <select
+        id="pengambilan"
+        style="width:100%;padding:12px;">
+
+            <option value="Bawa Ditempat">
+
+                Ambil di Toko
+
+            </option>
+
+            <option value="Diantar">
+
+                Diantar (+Rp30.000)
+
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <b>Aksesoris Tambahan</b>
+
+        <br><br>
+
+        <label>
+
+            <input type="checkbox" id="flash">
+
+            Flash (+Rp20.000)
+
+        </label>
+
+        <br>
+
+        <label>
+
+            <input type="checkbox" id="tripod">
+
+            Tripod (+Rp15.000)
+
+        </label>
+
+        <br>
+
+        <label>
+
+            <input type="checkbox" id="miniTripod">
+
+            Mini Tripod (+Rp10.000)
+
+        </label>
+
+        <br><br>
+
+        <b>Catatan</b>
+
+        <br><br>
+
+        <textarea
+        id="catatan"
+        rows="5"
+        style="width:100%;padding:12px;resize:none;"
+        placeholder="Tambahkan catatan apabila diperlukan..."></textarea>
+
+        <br><br>
+
+        <div class="info-box">
+
+            <h3>Informasi Pembayaran</h3>
+
+            <ul>
+
+                <li>Harga mengikuti produk yang dipilih.</li>
+
+                <li>Baterai tambahan mengikuti halaman detail produk.</li>
+
+                <li>Flash : Rp20.000</li>
+
+                <li>Tripod : Rp15.000</li>
+
+                <li>Mini Tripod : Rp10.000</li>
+
+                <li>Ongkir : Rp30.000 (Diantar)</li>
+
+                <li>Admin BNI : 2%</li>
+
+                <li>Invoice dibuat otomatis.</li>
+
+            </ul>
+
+        </div>
+
+        <br>
+
+        <div align="center">
+
+            <button type="reset" class="btn">
+                RESET
+            </button>
+
+            &nbsp;&nbsp;
+
+            <button type="submit" class="btn">
+                KIRIM PEMBAYARAN
+            </button>
+
+        </div>
+
+    </form>
+
+</div>
+
+</div>
+
+<br>
+
+
+</body>
+
+</html>

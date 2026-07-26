@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Invoice</title>
+
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<div align="center" class="card invoice-card">
+
+    <h1 class="title" align="center">
+        MAKMUR JAYA KAMERA
+    </h1>
+
+    <p class="subtitle" align="center">
+        Rental Camera Invoice
+    </p>
+
+    <hr>
+
+    <table width="80%" cellpadding="6">
+
+        <tr>
+
+            <td>
+
+                <b>No Invoice</b><br>
+                <span id="noInvoice"></span>
+
+            </td>
+
+            <td align="right">
+
+                <b>Tanggal</b><br>
+                <span id="tanggal"></span>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <br>
+
+    <div class="info-box">
+
+        <h3>Data Customer</h3>
+
+        <table width="80%" cellpadding="5">
+
+            <tr>
+
+                <td width="180"><b>Nama</b></td>
+
+                <td id="namaCustomer"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Email</b></td>
+
+                <td id="emailCustomer"></td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+    <br>
+
+    <div class="info-box">
+
+        <h3>Detail Penyewaan</h3>
+
+        <table width="80%" cellpadding="8" border="0">
+
+            <tr>
+
+                <td><b>Produk</b></td>
+
+                <td id="produk"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Harga / Hari</b></td>
+
+                <td id="harga"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Lama Sewa</b></td>
+
+                <td id="hari"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Baterai Tambahan</b></td>
+
+                <td id="battery"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Biaya Baterai</b></td>
+
+                <td id="biayaBattery"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Flash</b></td>
+
+                <td id="flash"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Tripod</b></td>
+
+                <td id="tripod"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Mini Tripod</b></td>
+
+                <td id="miniTripod"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Ongkir</b></td>
+
+                <td id="ongkir"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Biaya Admin</b></td>
+
+                <td id="admin"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Metode Pembayaran</b></td>
+
+                <td id="metode"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Pengambilan</b></td>
+
+                <td id="pengambilan"></td>
+
+            </tr>
+
+            <tr>
+
+                <td><b>Catatan</b></td>
+
+                <td id="catatan"></td>
+
+            </tr>
+
+        </table>
+
+    </div>
+
+    <br>
+
+    <table width="80%" cellpadding="12">
+
+        <tr>
+
+            <td align="right">
+
+                <h2>
+
+                    TOTAL PEMBAYARAN
+
+                </h2>
+
+                <h1 id="grandTotal"
+                    style="color:#6a1b9a;">
+                </h1>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+    <hr>
+
+    <table width="80%">
+
+        <tr>
+
+            <td>
+
+                <b>Status Pembayaran</b><br>
+
+                Menunggu Konfirmasi Admin
+
+            </td>
+
+            <td align="right">
+
+                <button onclick="window.print()" class="btn-primary">
+
+                    Cetak Invoice
+
+                </button>
+
+            </td>
+
+        </tr>
+
+    </table>
+
+</div>
+
+</div>
+
+
+
+</body>
+
+</html>

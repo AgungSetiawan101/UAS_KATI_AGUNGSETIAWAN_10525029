@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DJI AVATA 2 | Makmur Jaya Kamera</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <div class="content-box">
+
+            <div class="detail-container">
+
+                <!-- FOTO PRODUK -->
+
+                <div class="detail-image">
+
+                    <img src="avata2.jfif" alt="DJI AVATA 2">
+
+                </div>
+
+                <!-- INFORMASI PRODUK -->
+
+                <div class="detail-info">
+
+                    <h1>DJI AVATA 2</h1>
+
+                    <p class="product-price">
+                        Rp 200.000 / Hari
+                    </p>
+
+                    <hr>
+
+                    <h3>Deskripsi Produk</h3>
+
+                    <p>
+                        DJI Avata 2 merupakan drone FPV (First Person View)
+                        generasi terbaru yang dirancang untuk menghasilkan video
+                        sinematik dengan sensasi terbang yang imersif.
+                        Dilengkapi desain Cinewhoop yang aman, kamera berkualitas
+                        tinggi, serta sistem stabilisasi canggih, drone ini sangat
+                        cocok digunakan untuk pembuatan film, cinematic video,
+                        olahraga ekstrem, hingga konten kreatif profesional.
+                    </p>
+
+                    <h3>Spesifikasi</h3>
+
+                    <ul>
+
+                        <li>Resolusi Video : 4K UHD @ 60fps</li>
+
+                        <li>Ultra-Wide Field of View</li>
+
+                        <li>RockSteady 3.0+</li>
+
+                        <li>HorizonSteady Stabilization</li>
+
+                        <li>Desain Cinewhoop dengan Pelindung Baling-baling</li>
+
+                        <li>Kompatibel dengan DJI Goggles & Motion Controller</li>
+
+                        <li>Manuver FPV Cepat dan Stabil</li>
+
+                    </ul>
+
+                    <hr>
+
+                    <!-- FORM PEMESANAN -->
+
+                    <form id="formDetail">
+
+                        <!-- KODE PRODUK -->
+
+                        <input
+                            type="hidden"
+                            id="kodeProduk"
+                            value="P008">
+
+                        <label>
+
+                            Lama Sewa (Hari)
+
+                        </label>
+
+                        <input
+                            type="number"
+                            id="lama"
+                            min="1"
+                            placeholder="Masukkan jumlah hari"
+                            required>
+
+                        <label>
+
+                            Baterai Tambahan
+
+                        </label>
+
+                        <div class="radio-group">
+
+                            <label>
+
+                                <input
+                                    type="radio"
+                                    name="baterai"
+                                    value="Iya">
+
+                                Iya
+
+                            </label>
+
+                            <label>
+
+                                <input
+                                    type="radio"
+                                    name="baterai"
+                                    value="Tidak"
+                                    checked>
+
+                                Tidak
+
+                            </label>
+
+                        </div>
+
+                        <div class="subtotal-box">
+
+                            <span>Subtotal</span>
+
+                            <h2 id="subtotal">
+
+                                Rp 0
+
+                            </h2>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn">
+
+                            PAYMENT
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="footer">
+
+            <h3>Makmur Jaya Kamera</h3>
+
+            <p>
+                <i>Abadikan Moment Anda Bersama Makmur Jaya Kamera</i>
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>

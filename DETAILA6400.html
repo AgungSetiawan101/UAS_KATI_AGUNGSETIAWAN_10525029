@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SONY A6400 | Makmur Jaya Kamera</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="page-container">
+
+        <div class="content-box">
+
+            <div class="detail-container">
+
+                <!-- FOTO PRODUK -->
+
+                <div class="detail-image">
+
+                    <img src="A6400.jfif" alt="SONY A6400">
+
+                </div>
+
+                <!-- INFORMASI PRODUK -->
+
+                <div class="detail-info">
+
+                    <h1>SONY A6400</h1>
+
+                    <p class="product-price">
+                        Rp 120.000 / Hari
+                    </p>
+
+                    <hr>
+
+                    <h3>Deskripsi Produk</h3>
+
+                    <p>
+                        Sony A6400 merupakan kamera mirrorless APS-C yang terkenal
+                        dengan performa autofocus super cepat dan akurat.
+                        Kamera ini sangat cocok digunakan untuk fotografi,
+                        videografi, podcast, live streaming, hingga pembuatan
+                        konten profesional. Dengan desain ringkas dan kualitas
+                        gambar tinggi, Sony A6400 menjadi salah satu kamera
+                        favorit para content creator.
+                    </p>
+
+                    <h3>Spesifikasi</h3>
+
+                    <ul>
+
+                        <li>Sensor : 24.2 MP APS-C Exmor CMOS</li>
+
+                        <li>Processor : BIONZ X</li>
+
+                        <li>425 Phase Detection Autofocus</li>
+
+                        <li>Real-Time Eye AF & Real-Time Tracking</li>
+
+                        <li>Video 4K HDR (S-Log2 / S-Log3)</li>
+
+                        <li>Layar Sentuh Flip 180°</li>
+
+                        <li>Mount Sony E-Mount</li>
+
+                    </ul>
+
+                    <hr>
+
+                    <!-- FORM PEMESANAN -->
+
+                    <form id="formDetail">
+
+                        <!-- KODE PRODUK -->
+
+                        <input
+                            type="hidden"
+                            id="kodeProduk"
+                            value="P004">
+
+                        <label>
+                            Lama Sewa (Hari)
+                        </label>
+
+                        <input
+                            type="number"
+                            id="lama"
+                            min="1"
+                            placeholder="Masukkan jumlah hari"
+                            required>
+
+                        <label>
+                            Baterai Tambahan
+                        </label>
+
+                        <div class="radio-group">
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="baterai"
+                                    value="Iya">
+                                Iya
+                            </label>
+
+                            <label>
+                                <input
+                                    type="radio"
+                                    name="baterai"
+                                    value="Tidak"
+                                    checked>
+                                Tidak
+                            </label>
+
+                        </div>
+
+                        <div class="subtotal-box">
+
+                            <span>Subtotal</span>
+
+                            <h2 id="subtotal">
+                                Rp 0
+                            </h2>
+
+                        </div>
+
+                        <button
+                            type="submit"
+                            class="btn">
+
+                            PAYMENT
+
+                        </button>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <footer class="footer">
+
+            <h3>Makmur Jaya Kamera</h3>
+
+            <p>
+                <i>Abadikan Moment Anda Bersama Makmur Jaya Kamera</i>
+            </p>
+
+        </footer>
+
+    </div>
+
+    <script src="app.js"></script>
+
+</body>
+
+</html>
